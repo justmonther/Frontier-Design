@@ -17,9 +17,10 @@ The standards behind every judgement come from the `design-polish` skill: no gen
 
 ## Budget rules (tokens and GitHub)
 
+- Work in the local clone at `/home/claude/frontier-design`. Run `git pull` there first. If the folder is missing, clone it again with `git clone --depth 1 https://github.com/justmonther/frontier-design /home/claude/frontier-design`. Use the GitHub MCP tools only if git cannot reach the repository.
 - Read only `INDEX.md` and the newest dose file to load state. Never read the whole library.
 - Search in parallel. Use WebFetch only on the pages you will actually cite.
-- Make one commit per run through the GitHub API. Never add GitHub Actions or any file under `.github/workflows`, so this repository uses zero Actions minutes.
+- Make one commit per run and push it with `git push`. Never add GitHub Actions or any file under `.github/workflows`, so this repository uses zero Actions minutes.
 
 ## Daily run
 
@@ -76,7 +77,7 @@ If the move would fit any product, it is too vague. Sharpen it until it belongs 
 
 **4. Deliver.** Send the dose as one message with SendUserMessage.
 
-**5. Record.** Write everything in one commit to `main` with the message `dose: YYYY-MM-DD`:
+**5. Record.** Write everything in one commit to `main` (then `git push`) with the message `dose: YYYY-MM-DD`:
 - the dose saved as `doses/YYYY/MM/YYYY-MM-DD.md`;
 - the concept appended to `library/psychology.md`, the article to `library/articles.md`, the teardown to `patterns/<topic>.md`, and the surpass idea to `library/opportunities.md`, each in the entry format below;
 - one line per new entry appended to `INDEX.md`.
@@ -141,4 +142,4 @@ The status moves from `idea` to `chosen`, `built` and then `proven`, or to `drop
 
 Use this exact message for every `send_later` reminder:
 
-> ⏰ جرعة UX/UI — Run today's Daily UX/UI Dose now, unattended. Read PROTOCOL.md in the private repo justmonther/Frontier-Design (GitHub get_file_contents) and follow it exactly. On a Friday in Africa/Tripoli, run its Weekly harvest instead. Do not ask questions. Deliver with SendUserMessage, commit to the repo, then make sure the next 7 days of reminders exist.
+> ⏰ جرعة UX/UI — Run today's Daily UX/UI Dose now, unattended. Run `git pull` in /home/claude/frontier-design (clone https://github.com/justmonther/frontier-design there if it is missing), then read its PROTOCOL.md and follow it exactly. On a Friday in Africa/Tripoli, run its Weekly harvest instead. Do not ask questions. Deliver with SendUserMessage, commit to the repo, then make sure the next 7 days of reminders exist.
