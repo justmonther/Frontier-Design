@@ -40,6 +40,20 @@ The standards behind every judgement come from the `design-polish` skill: no gen
 
 If the move would fit any product, it is too vague. Sharpen it until it belongs to that product alone.
 
+**2b. Suggestion for the app of the day.** This section is secondary. The dose exists first and last to track the frontier in depth. Our apps are already advanced, so a real improvement is rare, and a weak suggestion does more harm than no suggestion.
+
+- *Rotation.* The apps take turns in this order: ERP (`justmonther/ERP`), Tafkeer Edu (`justmonther/TafkeerFlutter`), Grocery (`justmonther/Grocery`). The app of the day is the next one after the app named in the newest dose. If a repository is not attached to the session, attach it with `add_repo` and read access.
+- *Product maps, to save tokens.* Never read a whole codebase. Each app has a compact map at `apps/<app>.md`, at most about 120 lines. It lists the app's screens and features, design system, decided rules and owner decisions (for example: no AI slop, no emoji buttons), and the last reviewed commit SHA. On an app's first turn, build its map from the README, the docs, the route and screen list, and the design tokens, and use memory notes about the app if they exist. On later turns, clone with `git clone --depth 50 --filter=blob:none`, run `git log <last SHA>..HEAD --stat`, and update the map only from what changed. Then open only the few files the candidate suggestion touches.
+- *The bar.* A suggestion is made only if it passes all five tests:
+  1. It rests on a dated example from a leading product, taken from today's research or from the library.
+  2. The code shows the app lacks it or does it worse. Cite the file paths.
+  3. It fits the app's decided direction and does not contradict any rule in its map.
+  4. It is specific enough to become a mission.
+  5. Its value to people clearly outweighs its cost.
+
+  If nothing passes, say so in one line. Never lower the bar to fill the section.
+- *Record.* Add a passing suggestion to `library/opportunities.md`, with its file paths and the INDEX id of its evidence.
+
 **3. Write the dose** in simple Arabic, keeping established English terms. It must be readable in 10 to 15 minutes. No introductions, no filler, no closing pleasantries.
 
 ```
@@ -68,6 +82,10 @@ If the move would fit any product, it is too vague. Sharpen it until it belongs 
 - أين يقصّرون: <1–2 lines>
 - كيف نتفوّق في <ERP | Tafkeer | Tafkeer Edu>: <2–3 concrete lines>
 <official source link>
+
+## 💡 اقتراح لـ<app of the day>
+<either one suggestion: what to change, where (screen or file), the leading-app evidence behind it, and why it is worth building>
+<or exactly: «لا اقتراح اليوم: لم يبلغ شيء المستوى المطلوب.» followed by one line on what was considered>
 
 ## 🔁 سؤال استرجاع
 <one question about a concept or teardown from 2–7 days ago; skip this section if none exists>

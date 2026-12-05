@@ -17,6 +17,7 @@ A living, dated library of what the best product teams are shipping now, the beh
 | `library/opportunities.md` | Surpass ideas per product, with status |
 | `doses/YYYY/MM/` | Dated archive of every dose and weekly harvest |
 | `sources.md` | Watchlist of teams and publications |
+| `apps/<app>.md` | Compact product maps of ERP, Tafkeer Edu and Grocery, used for the daily suggestion |
 
 ## House rules
 
