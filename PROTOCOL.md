@@ -4,7 +4,7 @@ This file is the full instruction set for the scheduled runs. It is read only by
 
 ## Purpose
 
-Each morning at 10:00 (Africa/Tripoli) the run gives the owner a short Arabic digest, the «جرعة UX/UI», and grows this library. The aim is not to admire the best teams but to understand them well enough to beat them in our own products. The chat session is only the delivery channel. This repository is the memory.
+Each morning (about 10:00, Africa/Tripoli) a fresh scheduled session gives the owner a short Arabic digest, the «جرعة UX/UI», and grows this library. The aim is not to admire the best teams but to understand them well enough to beat them in our own products. Every run starts from nothing, so this repository is the whole memory.
 
 **Owner and products.** The owner is a designer and founder building Arabic-first products:
 - **ERP** (repo `justmonther/ERP`): a calm, simple and private alternative to Odoo, with a Trello-like board, topic discussions, a messaging app and a Drive-like Files app.
@@ -17,7 +17,7 @@ The standards behind every judgement come from the `design-polish` skill: no gen
 
 ## Budget rules (tokens and GitHub)
 
-- Work in the local clone at `/home/claude/frontier-design`. Run `git pull` there first. If the folder is missing, clone it again with `git clone --depth 1 https://github.com/justmonther/frontier-design /home/claude/frontier-design`. Use the GitHub MCP tools only if git cannot reach the repository.
+- Work in the local clone at `/home/claude/frontier-design`. Run `git pull` there first. If the folder is missing (always true in a fresh session), first attach the repository with `add_repo` (owner justmonther, repo Frontier-Design, push access), then clone it with `git clone --depth 1 https://github.com/justmonther/frontier-design /home/claude/frontier-design`. Use the GitHub MCP tools only if git cannot reach the repository.
 - Read only `INDEX.md` and the newest dose file to load state. Never read the whole library.
 - Search in parallel. Use WebFetch only on the pages you will actually cite.
 - Make one commit per run and push it with `git push`. Never add GitHub Actions or any file under `.github/workflows`, so this repository uses zero Actions minutes.
@@ -93,7 +93,7 @@ If the move would fit any product, it is too vague. Sharpen it until it belongs 
 الجواب: <short answer>
 ```
 
-**4. Deliver.** Send the dose as one message with SendUserMessage.
+**4. Deliver.** Send the dose as one message with SendUserMessage, and end the run with the same dose as the final message.
 
 **5. Record.** Write everything in one commit to `main` (then `git push`) with the message `dose: YYYY-MM-DD`:
 - the dose saved as `doses/YYYY/MM/YYYY-MM-DD.md`;
@@ -101,8 +101,6 @@ If the move would fit any product, it is too vague. Sharpen it until it belongs 
 - one line per new entry appended to `INDEX.md`.
 
 News is perishable, so it lives only in the dose file.
-
-**6. Keep the schedule alive.** Call `list_triggers`. Make sure a pending `send_later` reminder exists in this session at 10:00 Africa/Tripoli for each of the next 7 days, using the message in "Reminder text" below. Create only the missing days, and never create duplicates.
 
 **If a step fails,** deliver what is ready and add one short line saying what failed. If GitHub is unreachable, deliver anyway and commit the missed files at the next run. Never invent news, quotes, numbers, examples or links.
 
@@ -116,7 +114,6 @@ News is perishable, so it lives only in the dose file.
    - a 5-question quiz on the week's concepts and teardowns, shown with the quiz widget (`mcp__widgets__quiz_display_v0`) if it is available, otherwise as text with the answers at the end.
 4. Commit `doses/YYYY/MM/YYYY-MM-DD-harvest.md` and `canon.md` with the message `harvest: YYYY-MM-DD`.
 5. On the first Friday of each month, call `propose_skills` with `edits` on the `design-frontier` skill. Replace only its "Canon snapshot" section with the top 12 canon items, one line each. Tell the owner in one line that the update card is ready to save.
-6. Run step 6 of the daily run.
 
 ## Entry formats
 
@@ -156,8 +153,3 @@ Source: <link>
 ```
 The status moves from `idea` to `chosen`, `built` and then `proven`, or to `dropped`, but only when the owner says so.
 
-## Reminder text
-
-Use this exact message for every `send_later` reminder:
-
-> ⏰ جرعة UX/UI — Run today's Daily UX/UI Dose now, unattended. Run `git pull` in /home/claude/frontier-design (clone https://github.com/justmonther/frontier-design there if it is missing), then read its PROTOCOL.md and follow it exactly. On a Friday in Africa/Tripoli, run its Weekly harvest instead. Do not ask questions. Deliver with SendUserMessage, commit to the repo, then make sure the next 7 days of reminders exist.
