@@ -3,3 +3,7 @@
 One line per entry. Format: `- <id> | <title> | tags: <tags> | <file> | <date>`.
 Ids: C concept, A article, P pattern, O opportunity.
 
+- C001 | Automation Bias | tags: ai, trust, verification | library/psychology.md | 2026-12-05
+- A001 | NN/g — Can AI Generate Good Designs from Raw User Data? | tags: ai-generation, research, context | library/articles.md | 2026-12-05
+- P001 | Linear — automations that update documents, with dry runs | tags: ai, documents, automation, trust | patterns/ai-interfaces.md | 2026-12-05
+- O001 | ERP — decision-to-document update drafts | tags: erp, documents, ai, trust | library/opportunities.md | 2026-12-05
