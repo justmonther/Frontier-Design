@@ -5,3 +5,6 @@ Entries follow the "Opportunity" format in `PROTOCOL.md`. Status: idea → chose
 ### O001 — ERP — Decision-to-document update drafts (2026-12-05) — status: idea
 When a topic discussion reaches a decision or a board card moves to Done, the agent proposes the edit to the linked Files document as a highlighted in-text draft, each passage linked to the message or card that caused it; the owner accepts or rejects in one tap and accepted edits enter version history under the agent and the approver. Beats Linear by protecting the reader, not only the automation author, and by previewing in Arabic RTL. From: P001
 
+
+### O002 — Tafkeer — Layer-snapped markup with a stated reading (2026-12-06) — status: idea
+In the editor, a circle or pin drawn on a generated design snaps to the real layer under it; the chosen agent (Sana, Duha or Thakaa) states its reading in one line and highlights the layers it will change, then delivers the edit as a variant beside the original, accepted or rejected in one tap, followed by exact property controls (size, spacing, colour) next to the layer. Beats Pillowfort by closing the gulf of evaluation, not only execution, and by working on Arabic RTL text layers. From: P002

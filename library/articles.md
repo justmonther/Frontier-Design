@@ -10,3 +10,11 @@ Entries follow the "Article" format in `PROTOCOL.md`.
 - Practise "UX-context design": curate and maintain the knowledge fed to generation.
 https://www.nngroup.com/articles/raw-data-vs-synthesized-data/
 
+
+### A002 — Research-In-The-Loop: How UXR Adapts to Development at AI Speed (NN/g, Tony Alicea, 2026-11-13) — read 2026-12-06
+- Researchers define what each release must capture; coding agents build the instrumentation with the feature; results feed the next requirements.
+- Add a research section to every feature spec: expected outcomes, signs of success, signs of harm, what to track, when to talk to people (example groups metrics by department, not person).
+- Balance evaluation (did the predicted happen?), investigation (why?) and discovery (what did we not anticipate?); instrumentation speeds the first two, never replaces the third.
+- Keep qualitative research on a cadence (e.g. weekly) and on triggers, especially before hard-to-reverse decisions like pricing or sensitive-data handling.
+- Metrics are not a full evaluation: define comparison groups, sample sizes, observation periods, and check the metric measures the intended outcome.
+https://www.nngroup.com/articles/research-in-the-loop/

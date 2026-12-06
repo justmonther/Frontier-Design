@@ -7,3 +7,7 @@ Ids: C concept, A article, P pattern, O opportunity.
 - A001 | NN/g — Can AI Generate Good Designs from Raw User Data? | tags: ai-generation, research, context | library/articles.md | 2026-12-05
 - P001 | Linear — automations that update documents, with dry runs | tags: ai, documents, automation, trust | patterns/ai-interfaces.md | 2026-12-05
 - O001 | ERP — decision-to-document update drafts | tags: erp, documents, ai, trust | library/opportunities.md | 2026-12-05
+- C002 | Gulf of Execution & Gulf of Evaluation | tags: ai, editing, direct-manipulation, feedback | library/psychology.md | 2026-12-06
+- A002 | NN/g — Research-In-The-Loop: How UXR Adapts to Development at AI Speed | tags: research, ai-development, metrics | library/articles.md | 2026-12-06
+- P002 | Google Labs Pillowfort — markup on the live output | tags: ai, editing, canvas, markup | patterns/editors-and-creation.md | 2026-12-06
+- O002 | Tafkeer — layer-snapped markup with a stated reading | tags: tafkeer, editor, ai, markup | library/opportunities.md | 2026-12-06
