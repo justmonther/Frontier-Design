@@ -18,3 +18,11 @@ https://www.nngroup.com/articles/raw-data-vs-synthesized-data/
 - Keep qualitative research on a cadence (e.g. weekly) and on triggers, especially before hard-to-reverse decisions like pricing or sensitive-data handling.
 - Metrics are not a full evaluation: define comparison groups, sample sizes, observation periods, and check the metric measures the intended outcome.
 https://www.nngroup.com/articles/research-in-the-loop/
+
+### A003 — Design Systems 101 (NN/g, Therese Fessenden, 2026-12-04) — read 2026-12-07
+- A design system is "a living collection of assets and standards intended to manage design at scale", more than a component library: styles, tokens, guidelines and mandatory standards (accessibility crosses every layer).
+- Tokens are named values that store visual decisions; limiting choices reduces inconsistency.
+- AI speeds output, so inconsistency spreads faster; without a system AI output is generic, and AI can use a system only if its knowledge is written down (purpose-based names, distinct component descriptions, documented guidelines).
+- A system is as effective as the team that runs it: governance, support, and adoption measured by usage, adherence and trust.
+- Most teams adapt an existing system; heavy modification erodes the savings; not worth it for short-lived prototypes.
+https://www.nngroup.com/articles/design-systems-101/

@@ -8,3 +8,6 @@ When a topic discussion reaches a decision or a board card moves to Done, the ag
 
 ### O002 — Tafkeer — Layer-snapped markup with a stated reading (2026-12-06) — status: idea
 In the editor, a circle or pin drawn on a generated design snaps to the real layer under it; the chosen agent (Sana, Duha or Thakaa) states its reading in one line and highlights the layers it will change, then delivers the edit as a variant beside the original, accepted or rejected in one tap, followed by exact property controls (size, spacing, colour) next to the layer. Beats Pillowfort by closing the gulf of evaluation, not only execution, and by working on Arabic RTL text layers. From: P002
+
+### O003 — Tafkeer Edu — Generation-first predictions in the study chat (2026-12-07) — status: idea
+In the planned paid study chat, predictions are sentence stems with blanks ("I think the next step is ___ because ___") that place the cursor in the first blank, never full messages; none appear before an attempt or during knowledge checks, and after a wrong answer a "why did you choose ___?" stem appears on its own, as Khan learned from Khanmigo. A redo completed this way counts toward lesson progress; blanks are Arabic RTL and accept mixed maths. Beats ChatGPT's predictions by saving effort without stealing the learning (C003). From: P003

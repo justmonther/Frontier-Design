@@ -11,3 +11,7 @@ Ids: C concept, A article, P pattern, O opportunity.
 - A002 | NN/g — Research-In-The-Loop: How UXR Adapts to Development at AI Speed | tags: research, ai-development, metrics | library/articles.md | 2026-12-06
 - P002 | Google Labs Pillowfort — markup on the live output | tags: ai, editing, canvas, markup | patterns/editors-and-creation.md | 2026-12-06
 - O002 | Tafkeer — layer-snapped markup with a stated reading | tags: tafkeer, editor, ai, markup | library/opportunities.md | 2026-12-06
+- C003 | Generation Effect | tags: learning, memory, ai-tutor, effort | library/psychology.md | 2026-12-07
+- A003 | NN/g — Design Systems 101 | tags: design-systems, tokens, ai-context, governance | library/articles.md | 2026-12-07
+- P003 | ChatGPT/Codex — Composer predictions | tags: ai, chat, suggestions, learning | patterns/learning-and-motivation.md | 2026-12-07
+- O003 | Tafkeer Edu — generation-first predictions in the study chat | tags: tafkeer-edu, ai-tutor, chat, learning | library/opportunities.md | 2026-12-07
