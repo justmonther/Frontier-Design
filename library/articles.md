@@ -26,3 +26,11 @@ https://www.nngroup.com/articles/research-in-the-loop/
 - A system is as effective as the team that runs it: governance, support, and adoption measured by usage, adherence and trust.
 - Most teams adapt an existing system; heavy modification erodes the savings; not worth it for short-lived prototypes.
 https://www.nngroup.com/articles/design-systems-101/
+
+### A004 — Should You Actually Add AI To That? A Four-Question Audit For Product Teams (Smashing Magazine, Victor Yocco, 2026-11-12) — read 2026-12-08
+- An AI feature must clear a break-even line: return more than users pay to adjust, via effort removed, errors caught or consistency; time saved can be spent re-checking output.
+- Q1 total effort including checking (pre-fill can relocate effort to verification); Q2 does it beat the user's current method, workarounds included.
+- Q3 can the user catch the errors — low-visibility, high-consequence features ship with provenance and verification prompts or not at all; meeting summaries need linked timestamps behind action items.
+- Q4 after a year, can the user still tell when the AI is wrong — Dratsch et al. 2023: with wrong AI suggestions, experienced radiologists fell 82.3%→45.5%, least experienced 79.7%→19.8%.
+- Run it in 60 minutes with someone who does the work; write conditions into the brief as scope proposals, not reasons to kill the feature.
+https://www.smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/

@@ -15,3 +15,7 @@ Ids: C concept, A article, P pattern, O opportunity.
 - A003 | NN/g — Design Systems 101 | tags: design-systems, tokens, ai-context, governance | library/articles.md | 2026-12-07
 - P003 | ChatGPT/Codex — Composer predictions | tags: ai, chat, suggestions, learning | patterns/learning-and-motivation.md | 2026-12-07
 - O003 | Tafkeer Edu — generation-first predictions in the study chat | tags: tafkeer-edu, ai-tutor, chat, learning | library/opportunities.md | 2026-12-07
+- C004 | Cognitive Offloading | tags: memory, ai, meetings, skill-decay | library/psychology.md | 2026-12-08
+- A004 | Smashing — Should You Actually Add AI To That? A Four-Question Audit | tags: ai-features, verification, effort, skill-decay | library/articles.md | 2026-12-08
+- P004 | Notion — Notetaker | tags: meetings, ai, transcription, privacy, consent | patterns/chat-and-collaboration.md | 2026-12-08
+- O004 | ERP — consent-visible meetings with accepted, timestamped tasks | tags: erp, meetings, privacy, ai, tasks | library/opportunities.md | 2026-12-08
