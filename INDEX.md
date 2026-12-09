@@ -19,3 +19,7 @@ Ids: C concept, A article, P pattern, O opportunity.
 - A004 | Smashing — Should You Actually Add AI To That? A Four-Question Audit | tags: ai-features, verification, effort, skill-decay | library/articles.md | 2026-12-08
 - P004 | Notion — Notetaker | tags: meetings, ai, transcription, privacy, consent | patterns/chat-and-collaboration.md | 2026-12-08
 - O004 | ERP — consent-visible meetings with accepted, timestamped tasks | tags: erp, meetings, privacy, ai, tasks | library/opportunities.md | 2026-12-08
+- C005 | Loss Aversion | tags: regeneration, editing, streaks, ethics | library/psychology.md | 2026-12-09
+- A005 | Smashing — AI Sped Up The Build: How Can Accessibility Testing Keep Up? | tags: accessibility, ai-development, qa, process | library/articles.md | 2026-12-09
+- P005 | Google Nano Banana 3 — flat image into editable layers | tags: ai, image, layers, editing, text | patterns/editors-and-creation.md | 2026-12-09
+- O005 | Tafkeer — flat Arabic design back to live layers | tags: tafkeer, import, arabic, layers, honesty | library/opportunities.md | 2026-12-09

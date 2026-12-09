@@ -34,3 +34,11 @@ https://www.nngroup.com/articles/design-systems-101/
 - Q4 after a year, can the user still tell when the AI is wrong — Dratsch et al. 2023: with wrong AI suggestions, experienced radiologists fell 82.3%→45.5%, least experienced 79.7%→19.8%.
 - Run it in 60 minutes with someone who does the work; write conditions into the brief as scope proposals, not reasons to kill the feature.
 https://www.smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/
+
+### A005 — AI Sped Up The Build: How Can Accessibility Testing Keep Up? (Smashing Magazine, Andrew Chung of Level Access, 2026-11-17) — read 2026-12-09
+- Level Access 2026 report (2,500+ pros): AI sped up planning 58%, design 61%, development 51%, but QA/testing only 30%.
+- WebAIM Million: automatically detected errors rose 10.1% in a year (51 → 56.1 per page); AI-assisted coding a possible factor.
+- Improvers differ by training, communication and culture, not AI use (correlational); mature programs ~6× likelier to say AI helps prioritise.
+- Three human checkpoints: find early (handoffs, PR gates, a named owner per check), fix while context is fresh (re-test AI drafts), prove it (regression tests, PR notes with the assistive tech used).
+- Automated passes miss keyboard-trapped submenus; "everyone owns it" becomes "nobody did it". (Author's company sells accessibility tooling.)
+https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/
