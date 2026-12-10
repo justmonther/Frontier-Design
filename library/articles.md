@@ -42,3 +42,11 @@ https://www.smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/
 - Three human checkpoints: find early (handoffs, PR gates, a named owner per check), fix while context is fresh (re-test AI drafts), prove it (regression tests, PR notes with the assistive tech used).
 - Automated passes miss keyboard-trapped submenus; "everyone owns it" becomes "nobody did it". (Author's company sells accessibility tooling.)
 https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/
+
+### A006 — How To Make Your Design System Documentation AI-Ready (Smashing Magazine, 2026-12-08) — read 2026-12-10
+- The failure is in the writing, not the plumbing: in zeroheight's survey (123 practitioners) 48% run an MCP server but 17% rate their docs "very AI-ready"; agents read only what is on the page, literally.
+- Put the API on the page as data: props, types, defaults and token values generated from code as text (Custom Elements Manifest, Design Tokens format); 3 of 4 pilot systems failed a props question though the info existed in non-text form.
+- State rule strength (must / must-not / should / should-not); write down invalid combinations; name the keys instead of "keyboard accessible".
+- Self-audit: page with JavaScript off, copy props as text, ask an agent the same question five times (long answers shared only 28–61% of words).
+- Author is Lead Design Advocate at zeroheight, which built the DS ARC audit tool used; one run per system, 40-page sample.
+https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/

@@ -27,3 +27,8 @@ Rule for us: whatever we store for the user links back to its source in one tap,
 What: losses weigh more than equal gains (Kahneman & Tversky, Prospect Theory, 1979; original estimate ~2.25×); a 2024 meta-analysis (Walasek, Mullett & Stewart) found a mean of 1.31 in risky choice — real but smaller than often claimed. Evidence: https://thedecisionlab.com/biases/loss-aversion.
 Seen in: Google Nano Banana 3 — "change one piece at a time, instead of starting over", so regenerating no longer risks losing what the user liked (2026-12-08); Duolingo — the streak, where losing accumulated days hurts more than gaining one, and Streak Freeze sells protection from that loss.
 Rule for us: never put a user's finished work at risk — every regeneration arrives as a variant beside the original, anything liked can be locked in one tap; never weaponise loss (fake countdowns).
+
+### C006 — Default Effect (2026-12-10)
+What: people mostly keep the pre-set option they get by doing nothing (effort, status quo bias, linked to loss aversion C005); BIT made payroll giving the default at Home Retail Group and participation rose from about 10% to 49%. Evidence: https://thedecisionlab.com/reference-guide/psychology/defaults.
+Seen in: QuickBooks in Claude — "By default, nothing is saved until you approve it", and the user loosens when Claude asks; Apple App Tracking Transparency — no cross-company tracking unless the user taps Allow.
+Rule for us: set each default by the cost of error — irreversible actions ask by default, reversible ones apply at once with visible undo; never default people into exposing data or paying.

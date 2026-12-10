@@ -23,3 +23,7 @@ Ids: C concept, A article, P pattern, O opportunity.
 - A005 | Smashing — AI Sped Up The Build: How Can Accessibility Testing Keep Up? | tags: accessibility, ai-development, qa, process | library/articles.md | 2026-12-09
 - P005 | Google Nano Banana 3 — flat image into editable layers | tags: ai, image, layers, editing, text | patterns/editors-and-creation.md | 2026-12-09
 - O005 | Tafkeer — flat Arabic design back to live layers | tags: tafkeer, import, arabic, layers, honesty | library/opportunities.md | 2026-12-09
+- C006 | Default Effect | tags: defaults, approval, privacy, ethics | library/psychology.md | 2026-12-10
+- A006 | Smashing — How To Make Your Design System Documentation AI-Ready | tags: design-systems, ai-context, documentation, accessibility | library/articles.md | 2026-12-10
+- P006 | QuickBooks in Claude — approval by default, graded by reversibility | tags: ai, agents, approval, undo, audit | patterns/ai-interfaces.md | 2026-12-10
+- O006 | ERP — reversibility ladder and in-place trace for agent actions | tags: erp, agents, approval, undo, privacy | library/opportunities.md | 2026-12-10
