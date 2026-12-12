@@ -27,3 +27,7 @@ Ids: C concept, A article, P pattern, O opportunity.
 - A006 | Smashing — How To Make Your Design System Documentation AI-Ready | tags: design-systems, ai-context, documentation, accessibility | library/articles.md | 2026-12-10
 - P006 | QuickBooks in Claude — approval by default, graded by reversibility | tags: ai, agents, approval, undo, audit | patterns/ai-interfaces.md | 2026-12-10
 - O006 | ERP — reversibility ladder and in-place trace for agent actions | tags: erp, agents, approval, undo, privacy | library/opportunities.md | 2026-12-10
+- C007 | Direct Manipulation | tags: editing, ai, sliders, reversibility | library/psychology.md | 2026-12-12
+- A007 | Baymard — Food Delivery & Takeout Quantitative UX: 3 Takeaways | tags: ecommerce, checkout, fees, customization, grocery | library/articles.md | 2026-12-12
+- P007 | Adobe in Claude — describe in words, then adjust by hand | tags: ai, editing, sliders, chat, image | patterns/editors-and-creation.md | 2026-12-12
+- O007 | Tafkeer — prompts that hand back controls, pinned hand-set values | tags: tafkeer, editor, ai, arabic, controls | library/opportunities.md | 2026-12-12

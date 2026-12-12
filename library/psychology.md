@@ -32,3 +32,8 @@ Rule for us: never put a user's finished work at risk — every regeneration arr
 What: people mostly keep the pre-set option they get by doing nothing (effort, status quo bias, linked to loss aversion C005); BIT made payroll giving the default at Home Retail Group and participation rose from about 10% to 49%. Evidence: https://thedecisionlab.com/reference-guide/psychology/defaults.
 Seen in: QuickBooks in Claude — "By default, nothing is saved until you approve it", and the user loosens when Claude asks; Apple App Tracking Transparency — no cross-company tracking unless the user taps Allow.
 Rule for us: set each default by the cost of error — irreversible actions ask by default, reversible ones apply at once with visible undo; never default people into exposing data or paying.
+
+### C007 — Direct Manipulation (2026-12-12)
+What: acting on visible objects with "physical, incremental, and reversible" actions whose effects are "immediately visible on the screen" (Shneiderman; NN/g); recognition over recall, easy to spot and undo errors; slow for many actions on many objects. DirectGPT (CHI '24, n=12) added selection and drag-to-prompt to ChatGPT: 56s vs 1min 57s per trial, 1.90 vs 3.67 prompts, 5.83 vs 19.98 words per prompt. Evidence: https://www.nngroup.com/articles/direct-manipulation/ · https://arxiv.org/pdf/2310.03691.
+Seen in: Adobe in Claude — "Describe the changes you want in your own words or step in to make the adjustments yourself" (2026-12-10); YouTube — reorder playlist videos by dragging (NN/g example).
+Rule for us: every AI edit leaves the object visible and adjustable by hand afterwards — words to start, hands to finish; bulk changes stay with words and commands.

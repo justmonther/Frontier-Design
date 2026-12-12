@@ -50,3 +50,11 @@ https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-
 - Self-audit: page with JavaScript off, copy props as text, ask an agent the same question five times (long answers shared only 28–61% of words).
 - Author is Lead Design Advocate at zeroheight, which built the DS ARC audit tool used; one run per system, 40-page sample.
 https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/
+
+### A007 — Food Delivery & Takeout Quantitative UX: 3 High-Level Takeaways from 40+ Charts (Baymard, 2026-11-25) — read 2026-12-12
+- Survey of 1,113 US shoppers: 55% placed their last order within 15 minutes of deciding, 15% in under 5 — easy order edits, fewer customization pages, simpler time picker, buy-again.
+- 1 in 2 selected add-ons, 1 in 3 customized (remove/add/substitute), 22% call some add-ons impulsive.
+- Customization inline (no subpages), familiar checkboxes and radio buttons, editable from the cart, prices always shown.
+- 54% say unexpected fees would likely stop the order; service 48%, customization 38%, delivery 37%, small-order 32%, taxes 17% — show fees before checkout and explain what service fees fund.
+- Author: Richard Lam (Baymard). Directly relevant to Grocery.
+https://baymard.com/research-articles/food-delivery-and-takeout-quantitative-ux-insights-2026
